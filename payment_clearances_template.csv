@@ -1,0 +1,1 @@
+payment_id,po_id,payment_date,payment_method,reference_code,paid_amount,allocated_amount,credit_balance,clearance_state,owner_approved,verified_by,verified_at,remarks
